@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lecture 1. What is an OS.md",
+                "file": "Lecture 22. File System Implementations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lecture 1. What is an OS"
+              "title": "Lecture 22. File System Implementations"
             }
           }
         ]
@@ -188,20 +188,35 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Lecture 10. Memory Management Policy.md",
-    "Lecture 9. Paging Scheme Design.md",
-    "Lecture 4. Advanced Scheduling Schemes.md",
-    "Lecture 1. What is an OS.md",
+    "Lecture 21. File System Design.md",
+    "Lecture 20. Files and Directories.md",
+    "Lecture 19. RAID.md",
+    "Lecture 18. Hard Disks and Their Management.md",
+    "Lecture 17. IO subsystems.md",
+    "Lecture 16. Deadlocks.md",
+    "Lecture 15. Concurrent Data Structures.md",
+    "Lecture 14. Semaphores.md",
+    "Lecture 13. Conditional Variables.md",
+    "Lecture 25. Flash Memory and SSDs.md",
+    "Lecture 24. File System Journaling.md",
+    "Lecture 23. File System Consistency.md",
+    "Lecture 22. File System Implementations.md",
+    "Materials/Pasted image 20260610125245.png",
+    "Lecture 12. Locks.md",
+    "Untitled 1.md",
+    "Materials/13-Conditional Variables.pdf",
+    "Materials",
     "Lecture 11. Concurrency, Concepts and Case studies.md",
+    "Lecture 10. Memory Management Policy.md",
+    "Lecture 1. What is an OS.md",
+    "Lecture 9. Paging Scheme Design.md",
     "Lecture 8. Locality and Caching.md",
     "Lecture 7. Paging.md",
-    "Lecture 5. Memory and Address Space.md",
     "Lecture 6. Memory Segmentation.md",
+    "Lecture 5. Memory and Address Space.md",
+    "Lecture 4. Advanced Scheduling Schemes.md",
     "Lecture 3. Scheduling Basics.md",
     "Lecture 2. Program and Process.md",
-    "Welcome.md",
-    "Untitled.md",
-    "Template/Lecture Note.md",
     "Template"
   ]
 }

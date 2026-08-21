@@ -8,6 +8,7 @@ Tags:
 ---
 # Several Paging Scheme
 
+**Page Table bits calculation**
 ## Linear Table
 
 To have one page table for every process in the system, one virtual page number is mapped into physical page frame one-to-one
@@ -50,6 +51,10 @@ In here, we say PFN200, such as higher rank page table as **Page Directory Entri
 - one page access requires several memory accesses
 - complexity
 
+
+
+**Inverted Page Table** 
+...
 
 
 

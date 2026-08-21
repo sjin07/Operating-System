@@ -87,7 +87,7 @@ void* calloc(size_t num, size_t size)
 - since malloc makes its own data structure to track current break, we shouldn't directly call `brk` or `sbrk` directly
 
 **mmap**
-- copy file into memory space
+- copy file into memory space on annonymous
 
 > [!note]
 > **File mapped memory**: code, data, ...

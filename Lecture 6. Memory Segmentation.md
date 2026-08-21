@@ -78,7 +78,7 @@ $$\text{physical address} = \text{offset} + \text{base}$$
 
 **Ideas of Managing Free space**
 - **Best Fit**: Find free chunks the smallest but bigger than the request
-- **Worst Fit**: Finding the largest free chunk that bigger than the request
+- **Worst Fit**: Finding the largest free chunk that bigger than the request -> **the best!**
 - **First Fit**: Finding the first chunk that bigger than the request
 - **Next Fit**: searching from where one was looking at
 
