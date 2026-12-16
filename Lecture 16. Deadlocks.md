@@ -13,7 +13,7 @@ There are three bugs in concurrency:
 
 With a chart of lock acquirement, if there a cycle, it means deadlock
 
-![[Pasted image 20260610125245.png]]
+![Thread 1 holds L1 and waits for L2. Thread 2 holds L2 and waits for L1.](figures/16-deadlock-cycle.svg)
 
 There are four conditions a deadlock to occur
 - **Mutual Exclusion**: threads claim exclusive control of lock
